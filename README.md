@@ -88,7 +88,7 @@ flowchart LR
     <td width="50%" valign="top">
       <h3>🎓 Code with Bismillah</h3>
       <p>Ed-tech platform dedicated to advancing knowledge in data science, programming and bioinformatics.</p>
-      <a href="https://www.codewithbismillah.online"><img src="https://img.shields.io/badge/Visit-codewithbismillah.online-7F3FBF?style=flat-square&labelColor=0D1117" alt="Website"/></a>
+      <a href="https://www.codewithbismillah.com"><img src="https://img.shields.io/badge/Visit-codewithbismillah.com-7F3FBF?style=flat-square&labelColor=0D1117" alt="Website"/></a>
       <a href="https://www.linkedin.com/company/code-with-bismiallah/"><img src="https://img.shields.io/badge/LinkedIn-Company-0A66C2?style=flat-square&logo=linkedin&labelColor=0D1117" alt="LinkedIn"/></a>
     </td>
     <td width="50%" valign="top">
@@ -221,7 +221,7 @@ flowchart LR
       <a href="https://forem.com/mubashir1837">Forem</a>
     </li>
     <li><b>Reviews &amp; Mentions:</b>
-      <a href="https://www.trustpilot.com/review/codewithbismillah.online">Trustpilot</a> ·
+      <a href="https://www.trustpilot.com/review/codewithbismillah.com">Trustpilot</a> ·
       <a href="https://www.provenexpert.com/code-with-bismillah/">ProvenExpert</a> ·
       <a href="https://en.everybodywiki.com/Code_with_Bismillah">EverybodyWiki</a> ·
       <a href="https://www.quora.com/profile/Mubashir-Ali-959">Quora</a>
